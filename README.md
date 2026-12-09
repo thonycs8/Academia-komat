@@ -49,4 +49,4 @@ Os conteúdos genéricos não substituem desenhos aprovados, fichas técnicas, i
 - Catálogo de Divisórias KOMAT
 - Portefólio Divisórias e Paredes Móveis KOMAT (2021)
 
-Versão 0.2.0.
+Versão 0.2.1 — diagramas conceptuais e revisão do pipeline de publicação.
