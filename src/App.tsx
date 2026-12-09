@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { BookOpen, Boxes, DoorOpen, Factory, HardHat, Layers3, Search, ShieldCheck, GraduationCap, CheckCircle2, ChevronDown, ChevronRight, Menu, X, Wrench, PanelTop, Ruler, ClipboardCheck, Info, Construction, BookMarked, FileText, ListChecks, Award, ExternalLink, Play, RotateCcw, CircleHelp, ArrowLeft, ArrowRight, Check, AlertTriangle, Home, Library, Gauge, PackageCheck } from 'lucide-react'
+import { BookOpen, Search, ShieldCheck, GraduationCap, CheckCircle2, ChevronDown, ChevronRight, Menu, X, PanelTop, ClipboardCheck, Info, BookMarked, FileText, ListChecks, Award, ExternalLink, RotateCcw, CircleHelp, ArrowLeft, ArrowRight, Check, AlertTriangle, Home, Library } from 'lucide-react'
 import { modules, glossary, checklists, quiz, references, type Lesson } from './data/academy'
 
 type Page = 'home' | 'lesson' | 'glossary' | 'checklists' | 'assessment' | 'library'
@@ -45,7 +45,6 @@ function App() {
   function navigate(next: Page) { setPage(next); setMenuOpen(false); if (next === 'assessment') setQuizSubmitted(false) }
   const currentIcon = icons[modules.findIndex(m => m.id === active)] ?? BookOpen
   const CurrentIcon = currentIcon
-  const activeChecklist = checklists.find(c => c.id === expanded)
 
   return <div className="app-shell">
     <aside className={`sidebar ${menuOpen ? 'open' : ''}`}>
