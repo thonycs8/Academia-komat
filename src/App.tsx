@@ -43,8 +43,6 @@ function App() {
     setChecks(next); localStorage.setItem('komat-checks', JSON.stringify(next))
   }
   function navigate(next: Page) { setPage(next); setMenuOpen(false); if (next === 'assessment') setQuizSubmitted(false) }
-  const currentIcon = icons[modules.findIndex(m => m.id === active)] ?? BookOpen
-  const CurrentIcon = currentIcon
 
   return <div className="app-shell">
     <aside className={`sidebar ${menuOpen ? 'open' : ''}`}>
@@ -53,7 +51,7 @@ function App() {
       <div className="searchbox"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Pesquisar módulos..."/></div>
       <nav className="nav-list">
         <button className={`nav-item ${page==='home'?'active':''}`} onClick={()=>navigate('home')}><Home size={18}/><span>Visão geral</span></button>
-        {filteredModules.map((m,i) => { const I=icons[modules.findIndex(x=>x.id===m.id)] ?? BookOpen; return <button key={m.id} className={`nav-item ${active===m.id && (page==='lesson'||page==='home')?'active':''}`} onClick={()=>chooseModule(m.id)}><I size={18}/><span>{m.title}</span><ChevronRight size={14} className="nav-arrow"/></button> })}
+        {filteredModules.map(m => { const I=icons[modules.findIndex(x=>x.id===m.id)] ?? BookOpen; return <button key={m.id} className={`nav-item ${active===m.id && (page==='lesson'||page==='home')?'active':''}`} onClick={()=>chooseModule(m.id)}><I size={18}/><span>{m.title}</span><ChevronRight size={14} className="nav-arrow"/></button> })}
       </nav>
       <div className="side-label secondary-label">FERRAMENTAS DE FORMAÇÃO</div>
       <nav className="nav-list utility-nav">
