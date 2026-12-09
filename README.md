@@ -4,7 +4,7 @@ Plataforma de formação técnica independente, em português de Portugal, para 
 
 ## Funcionalidades
 - React 19 + TypeScript + Vite; interface responsiva.
-- 7 módulos e 27 lições estruturadas.
+- 7 módulos e 26 lições estruturadas.
 - Progresso de aprendizagem e checklists guardados no dispositivo.
 - Glossário pesquisável e teste de conhecimentos com correcção.
 - Biblioteca de documentação pública KOMAT.
