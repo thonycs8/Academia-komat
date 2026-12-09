@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { BookOpen, Search, ShieldCheck, GraduationCap, CheckCircle2, ChevronDown, ChevronRight, Menu, X, PanelTop, ClipboardCheck, Info, BookMarked, FileText, ListChecks, Award, ExternalLink, RotateCcw, CircleHelp, ArrowLeft, ArrowRight, Check, AlertTriangle, Home, Library } from 'lucide-react'
+import { BookOpen, Boxes, DoorOpen, Factory, HardHat, Layers3, Search, ShieldCheck, GraduationCap, CheckCircle2, ChevronDown, ChevronRight, Menu, X, PanelTop, ClipboardCheck, Info, BookMarked, FileText, ListChecks, Award, ExternalLink, RotateCcw, CircleHelp, ArrowLeft, ArrowRight, Check, AlertTriangle, Home, Library } from 'lucide-react'
 import { modules, glossary, checklists, quiz, references, type Lesson } from './data/academy'
 
 type Page = 'home' | 'lesson' | 'glossary' | 'checklists' | 'assessment' | 'library'
